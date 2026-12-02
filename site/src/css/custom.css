@@ -340,3 +340,61 @@ sup {
 
 article img
 {border-radius:8px;}
+
+/* Branding page */
+.branding-preview {
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  margin: 1rem 0;
+  background: var(--ifm-color-emphasis-100);
+  border: 1px solid var(--ifm-color-emphasis-200);
+}
+
+[data-theme='dark'] .branding-preview {
+  background: var(--ifm-color-emphasis-100);
+}
+
+.branding-logo {
+  width: 100%;
+  height: auto;
+}
+
+.branding-logo--sm {
+  max-width: 420px;
+}
+
+.branding-logo--md {
+  max-width: 520px;
+}
+
+.branding-logo--lg {
+  max-width: 640px;
+}
+
+.branding-logo--xl {
+  max-width: 720px;
+}
+
+.branding-swatch {
+  display: inline-block;
+  width: 2rem;
+  height: 1.25rem;
+  border-radius: 4px;
+  vertical-align: middle;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.branding-swatch--primary { background: #24878d; }
+.branding-swatch--primary-dark { background: #1f6f74; }
+.branding-swatch--primary-light { background: #3bb5bb; }
+.branding-swatch--secondary { background: #c2d7b0; }
+.branding-swatch--accent-green { background: #3e573f; }
+.branding-swatch--accent-sand { background: #f2e4a8; }
+.branding-swatch--wordmark-teal { background: #217694; }
+.branding-swatch--wordmark-cyan { background: #4fb0b5; }
+.branding-swatch--silhouette { background: #1e5e6e; }
+.branding-swatch--water { background: #5cc5d0; }
+.branding-swatch--sunset-red { background: #d83020; }
+.branding-swatch--sunset-orange { background: #f15a24; }
+.branding-swatch--sunset-yellow { background: #ffd154; }

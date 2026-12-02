@@ -141,6 +141,11 @@ const config: Config = {
               docId: 'media-coverage/index',
               label: 'Media Coverage',
             },
+            {
+              type: 'doc',
+              docId: 'branding/index',
+              label: 'Branding',
+            },
           ],
         },
         {to: '/news', label: 'News', position: 'right'},
@@ -216,6 +221,10 @@ const config: Config = {
             {
               label: 'Media Coverage',
               to: '/media-coverage',
+            },
+            {
+              label: 'Branding',
+              to: '/branding',
             },
           ],
         },
