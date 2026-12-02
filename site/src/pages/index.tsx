@@ -44,7 +44,7 @@ function TeamHeroSection() {
               <div className={styles.imageOverlay}>
                 <div className={styles.overlayText}>
                   <img 
-                    src="/img/logo-text-temp.svg" 
+                    src="/img/logos/coastman-logo-text.webp" 
                     alt="COASTMAN" 
                     className={styles.logoImage}
                   />
