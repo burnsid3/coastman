@@ -102,28 +102,21 @@
 }
 
 .overlayText {
+  margin: 0;
   padding: 0;
+  max-width: 70%;
+  color: #fff;
+  text-align: left;
+  font-size: clamp(0.95rem, 1.8vw, 1.5rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
 }
-
-
 
 @media screen and (min-width: 768px) {
   .imageOverlay {
     padding: 30px;
-  }
-}
-
-.overlayText .logoImage {
-  width: 50%;
-  max-height: 150px;
-  height: auto;
-  filter: none !important;
-}
-
-
-@media screen and (max-width: 767px) {
-  .overlayText .logoImage {
-    width: 70%;
   }
 }
 
@@ -322,14 +315,6 @@
     margin-bottom: 2rem;
   }
   
-  /* Mobile hero typography */
-  .overlayText h2 {
-    font-size: 1.8rem;
-  }
-  
-  .overlayText h3 {
-    font-size: 1.1rem;
-  }
 }
 
 .buttons {
@@ -537,13 +522,10 @@
   .imageOverlay {
     padding: 1.5rem 1rem 1rem 1rem;
   }
-  
-  .overlayText h2 {
-    font-size: 1.8rem;
-  }
-  
-  .overlayText p {
-    font-size: 1.1rem;
+
+  .overlayText {
+    max-width: 90%;
+    font-size: 0.85rem;
   }
   
   

@@ -42,13 +42,9 @@ function TeamHeroSection() {
                 className={styles.teamImage}
               />
               <div className={styles.imageOverlay}>
-                <div className={styles.overlayText}>
-                  <img 
-                    src="/img/logos/coastman-logo-text.webp" 
-                    alt="COASTMAN" 
-                    className={styles.logoImage}
-                  />
-                </div>
+                <h1 className={styles.overlayText}>
+                  COASTMAN: Co-developing Decision Support System for Coastal Mangrove-based Socio-ecological Systems in Eastern and Western Africa
+                </h1>
               </div>
             </div>
           </div>
